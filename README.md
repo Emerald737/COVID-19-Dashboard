@@ -3,6 +3,7 @@
 An interactive Excel dashboard showing monthly reported COVID-19 cases and deaths for Nigeria, Ghana, Kenya, South Africa and Egypt. Pick a country from the dropdown and the figures and chart update.
 
 **View the workbook:** https://1drv.ms/x/c/5f7cf19dfa9644a2/IQBASZ5hCKAPSrOUaiZ-mU5FAa8uLZfkEnMcLRDpRw3JWcI?e=OsT0HA
+**Summary:** [Covid Dashboard Summary.pdf](Covid%20Dashboard%20Summary.pdf)
 
 ## Data
 - Source: WHO COVID-19 daily cases and deaths data
